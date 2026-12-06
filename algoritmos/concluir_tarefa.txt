@@ -1,0 +1,27 @@
+algoritmo concluirtarefa
+
+    DECLARAR nomeprocurado COMO TEXTO
+    DECLARAR encontrada COMO LOGICO
+
+    encontrada <- FALSO
+
+    ESCREVER "Qual tarefa pretende concluir ?"
+    LER nomeProcurado
+
+    PARA CADA tarefa EM listaTarefas FAZER
+        SE tarefa.nome = nomeProcurado ENTÃO
+            tarefa.estado <- "Concluída"
+
+            encontrada <- VERDADEIRO
+
+            ESCREVER "Tarefa concluída com sucesso!"
+
+        FIM SE
+
+    FIM PARA
+
+    SE encontrada = FALSO ENTÃO
+        ESCREVER "Tarefa não encontrada."
+    FIM SE
+
+FIM ALGORITMO

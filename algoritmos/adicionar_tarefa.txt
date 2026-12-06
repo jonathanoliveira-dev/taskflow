@@ -1,0 +1,50 @@
+ALGORITMO AdicionarTarefa
+
+    DECLARAR nomeTarefa COMO TEXTO
+    DECLARAR listaTarefas COMO LISTA
+    DECLARAR novaTarefa COMO REGISTRO
+
+
+    ESCREVER "Qual é a tarefa ?"
+    LER nomeTarefa
+
+    SE nomeTarefa = "" ENTÃO
+        ESCREVER "Erro: o nome da tarefa está vazio."
+    SENÃO
+        novaTarefa.nome <- nomeTarefa
+        novaTarefa.estado <- "pendente"
+
+        ADICIONAR novaTarefa À listaTarefas
+
+        
+        ESCREVER "Tarefa adicionada com sucesso!"
+
+    FIM SE
+
+FIM ALGORITMO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ALGORITMO AdicionarTarefa: dá nome ao algoritmo.
+
+DECLARAR: cria uma variável.
+
+COMO TEXTO: indica que vamos guardar palavras.
+
+ESCREVER: apresenta uma mensagem.
+
+LER: recebe a resposta.
