@@ -4,7 +4,7 @@ ALGORITMO AdicionarTarefa
     DECLARAR listaTarefas COMO LISTA
     DECLARAR novaTarefa COMO REGISTRO
 
-
+    listaTarefas <- []
     ESCREVER "Qual é a tarefa ?"
     LER nomeTarefa
 
@@ -39,12 +39,12 @@ FIM ALGORITMO
 
 
 
-ALGORITMO AdicionarTarefa: dá nome ao algoritmo.
+#ALGORITMO AdicionarTarefa: dá nome ao algoritmo.
 
-DECLARAR: cria uma variável.
+#DECLARAR: cria uma variável.
 
-COMO TEXTO: indica que vamos guardar palavras.
+#COMO TEXTO: indica que vamos guardar palavras.
 
-ESCREVER: apresenta uma mensagem.
+#ESCREVER: apresenta uma mensagem.
 
-LER: recebe a resposta.
+#LER: recebe a resposta.
